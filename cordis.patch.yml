@@ -1,0 +1,7 @@
+# dsh-plugin-auditor bundle patch: mount the auditor row into the profile
+# composition. The row name resolves through the profile's node_modules
+# (the bundle is installed there by `dsh plugin --profile <name> add <dir>`).
+- insert:
+    - id: dsh-plugin-auditor
+      name: dsh-plugin-auditor
+      config: {}
