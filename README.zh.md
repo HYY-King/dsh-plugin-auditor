@@ -7,8 +7,8 @@ DeepSeek Harness 启动时会加载 profile 中的全部 bundle。第三方插�
 ## 安装
 
 ```sh
-# 从 git 仓库安装（发布后）
-dsh plugin --profile web add github:<owner>/dsh-plugin-auditor
+# 从 git 仓库安装
+dsh plugin --profile web add github:HYY-King/dsh-plugin-auditor
 
 # 或本地目录安装（开发调试）
 dsh plugin --profile web add D:\path\dsh-plugin-auditor

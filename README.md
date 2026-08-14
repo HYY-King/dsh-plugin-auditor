@@ -7,8 +7,8 @@ DeepSeek Harness loads every bundle in the profile at startup. Third-party plugi
 ## Install
 
 ```sh
-# from git (after publishing)
-dsh plugin --profile web add github:<owner>/dsh-plugin-auditor
+# from git
+dsh plugin --profile web add github:HYY-King/dsh-plugin-auditor
 
 # or from a local directory (development)
 dsh plugin --profile web add D:\path\dsh-plugin-auditor
